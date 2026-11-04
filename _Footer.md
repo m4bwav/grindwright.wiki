@@ -1,0 +1,1 @@
+This wiki describes grindwright 0.1.0 and was last updated on 2026-11-03. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/grindwright/issues). Not on a package registry: install from this repository.
