@@ -37,3 +37,7 @@ A quick look at the selector: a value 5 item that costs a person 30 minutes stil
 - [Versions and upgrading](Versions-and-Upgrading): releases.
 - [FAQ](FAQ): short answers.
 - [Development](Development): tests, evals and releases.
+
+## Works with
+
+Which other plugins pair with this one, and what each pair gives you: [Works with](Works-With).

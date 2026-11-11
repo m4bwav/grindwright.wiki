@@ -6,6 +6,7 @@
 - [How work is ranked](How-Work-Is-Ranked)
 - [Errors and edge cases](Errors-and-Edge-Cases)
 - [Running unattended](Running-Unattended)
+- [Works with](Works-With)
 - [FAQ](FAQ)
 
 **The releases**
