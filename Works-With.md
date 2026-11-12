@@ -22,6 +22,7 @@ grindwright decides what to work on next and keeps going. It doesn't make art, s
 | video, edit | [cinewright](https://github.com/m4bwav/cinewright) |
 | model | [polywright](https://github.com/m4bwav/polywright) |
 | balance | [ludowright](https://github.com/m4bwav/ludowright) |
+| feel | [game-juice](https://github.com/m4bwav/game-juice) |
 | writing | [editwright](https://github.com/m4bwav/editwright) |
 
 **Handoff.** The selector counts a lane as workable only when its plugin is installed. Ledger items in a lane carry the brief, and the session runs that plugin's skill on it. Lessons about a plugin go back to that plugin's own learnings file, so the plugin improves too.
