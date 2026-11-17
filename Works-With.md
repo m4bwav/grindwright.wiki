@@ -6,6 +6,8 @@ grindwright decides what to work on next and keeps going. It doesn't make art, s
 
 **Handoff.** Questions only a person can answer go into an [askwright](https://github.com/m4bwav/askwright) set. The ledger item is marked waiting, with the set id. grindwright then picks the next most valuable item in another lane. Each session starts by reading the answered sets and closing their items. The status page lists every set still open.
 
+**Status page links and who is running.** `grw.py --state X status --serve` shows a Who is running card: every agent session in the project when askwright is installed (its `agents.py`, including sessions that claimed nothing and open chainwright claims), otherwise the ledger's running claims alone. The page links back to the askwright project page and, since 0.19.0, to the steerwright project page, each only when that plugin knows the project and askwright's hub answers. Askwright also mounts this page at `/grind/<slug>/` on its hub.
+
 **Example.** A run on a film project needs a decision on the ending and an approval for a trailer cut. Both go on one page. Meanwhile grindwright renders sound effects and fixes subtitle timing. When you answer, the next session finishes the ending.
 
 **Use both when** you want the project to keep moving while you're away. Without askwright, grindwright can only leave questions in chat or in the HANDOFF file.
