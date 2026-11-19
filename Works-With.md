@@ -1,5 +1,3 @@
-# Works with
-
 grindwright decides what to work on next and keeps going. It doesn't make art, sound or code itself. It sends each piece of work to the plugin that owns that lane, and sends each question to askwright.
 
 ## askwright

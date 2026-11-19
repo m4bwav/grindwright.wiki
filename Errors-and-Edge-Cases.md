@@ -32,7 +32,7 @@ $ grw.py guard touch_main
 
 ```text
  "refused": [
-  "no askwright set: give --why (for a PR or a chat question)"
+  "no askwright set: give --pr or --why (for a PR or a chat question)"
  ]
 ```
 

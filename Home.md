@@ -6,6 +6,7 @@ It is not a promise of a finished game. There has been no live pilot on a real g
 
 Install in Claude Code:
 
+<!-- snippets: skip (install lines are not run by the verify script) -->
 ```sh
 /plugin marketplace add m4bwav/grindwright
 /plugin install grindwright@grindwright
@@ -24,8 +25,10 @@ A quick look at the selector: a value 5 item that costs a person 30 minutes stil
 ```text
    "title": "Rename a menu label",
    "lane": "bugs",
-   "score": 4.0,
+   "score": 4.6,
 ```
+
+Current version: 0.19.7.
 
 ## Pages
 

@@ -19,14 +19,15 @@ The ranker shows its reasons. This is a value 5 item on a weight 3 milestone, wi
    ],
 ```
 
-A value 2 item with no human cost:
+A value 2 item with no human cost, marked cost S (straightforward work gets x1.15):
 
 ```text
-   "score": 4.0,
+   "score": 4.6,
    "class": "filler",
    "why": [
     "value 2 -> 4",
-    "human 0 min x1.00"
+    "human 0 min x1.00",
+    "straightforward (cost S) x1.15"
    ],
 ```
 

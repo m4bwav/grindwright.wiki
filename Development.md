@@ -8,7 +8,7 @@ python scripts/budget.py
 The test run for this wiki:
 
 ```text
-Ran 53 tests OK
+Ran 258 tests OK
 ```
 
 CI runs the tests on Ubuntu, macOS and Windows, on Python 3.14 everywhere and on 3.9 on macOS and Windows, plus the size budget.
