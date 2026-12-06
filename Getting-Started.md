@@ -1,3 +1,15 @@
+New to this? Do these in order, skipping any you already have. `grw.py doctor` shows what is found at any point.
+
+1. Python 3.9 or later. Skip if `python --version` prints 3.9 or later; otherwise see [Install Python](Install-Python).
+2. Git, since the grind works in your game's repository ([Install Git](Install-Git)).
+3. Optional: the GitHub CLI, for questions and answers on issues and pull requests ([Install the GitHub CLI](Install-GitHub-CLI)).
+4. Optional: the lane plugins you want, listed in [Works with](Works-With).
+5. The plugin itself: in Claude Code, `/plugin marketplace add m4bwav/grindwright`, then `/plugin install grindwright@grindwright` (from the README; not run for this wiki).
+
+Stuck? See [Troubleshooting](Troubleshooting).
+
+## Requirements
+
 You need Python 3.9 or later. The scripts use only the standard library. In the examples, `grw.py` stands for the full path to `skills/grindwright/scripts/grw.py`. On Windows, run it with `python`; elsewhere, with `python3`.
 
 The skill does this setup for you. These are the steps it follows.

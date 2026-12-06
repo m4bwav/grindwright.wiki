@@ -1,7 +1,14 @@
+**Setup**
+
+- [Getting started](Getting-Started)
+- [Install Python](Install-Python)
+- [Install Git](Install-Git)
+- [Install the GitHub CLI](Install-GitHub-CLI)
+- [Troubleshooting](Troubleshooting)
+
 **Using it**
 
 - [Home](Home)
-- [Getting started](Getting-Started)
 - [Commands](Commands)
 - [How work is ranked](How-Work-Is-Ranked)
 - [Errors and edge cases](Errors-and-Edge-Cases)
