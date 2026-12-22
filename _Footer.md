@@ -1,1 +1,1 @@
-This wiki describes grindwright 0.19.7 and was last updated on 2026-11-18. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/grindwright/issues). Not on a package registry: install from this repository.
+This wiki describes grindwright 0.19.7 and was last updated on 2026-11-18. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/grindwright/issues). Not on a package registry: install from this repository. The [command list](Command-List) is from 0.32.0.

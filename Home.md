@@ -34,6 +34,7 @@ Current version: 0.19.7.
 
 - [Getting started](Getting-Started): set up a game's state folder.
 - [Commands](Commands): what the scripts print and how they refuse.
+- [Command list](Command-List): every command of `grw.py` 0.32.0 with its options, from the tool's own help.
 - [How work is ranked](How-Work-Is-Ranked): the score, the caps and what defers an item.
 - [Errors and edge cases](Errors-and-Edge-Cases): each refusal, with its message.
 - [Running unattended](Running-Unattended): the bounded driver and what is unproven.

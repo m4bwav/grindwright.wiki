@@ -10,6 +10,7 @@
 
 - [Home](Home)
 - [Commands](Commands)
+- [Command list](Command-List)
 - [How work is ranked](How-Work-Is-Ranked)
 - [Errors and edge cases](Errors-and-Edge-Cases)
 - [Running unattended](Running-Unattended)
